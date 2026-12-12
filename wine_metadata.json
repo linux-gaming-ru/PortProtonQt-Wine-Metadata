@@ -812,6 +812,9 @@
     {"name":"proton-cachyos-9.0-20241206-slr-x86_64_v3","url":"https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-9.0-20241206-slr/proton-cachyos-9.0-20241206-slr-x86_64_v3.tar.xz","size_human":"260.2 MiB"}
   ],
   "proton_wineland": [
+    {"name":"proton-wineland-11.0-20261211-x86_64","url":"https://github.com/nanomatters/proton-salkim/releases/download/wineland-11.0-20261211/proton-wineland-11.0-20261211-x86_64.tar.xz","size_human":"339.7 MiB"},
+    {"name":"proton-wineland-11.0-20261211-x86_64_v3","url":"https://github.com/nanomatters/proton-salkim/releases/download/wineland-11.0-20261211/proton-wineland-11.0-20261211-x86_64_v3.tar.xz","size_human":"339.8 MiB"},
+    {"name":"proton-wineland-11.0-20261211-x86_64_wow64","url":"https://github.com/nanomatters/proton-salkim/releases/download/wineland-11.0-20261211/proton-wineland-11.0-20261211-x86_64_wow64.tar.xz","size_human":"315.6 MiB"},
     {"name":"proton-wineland-11.0-20261202-x86_64","url":"https://github.com/nanomatters/proton-salkim/releases/download/wineland-11.0-20261202/proton-wineland-11.0-20261202-x86_64.tar.xz","size_human":"339.5 MiB"},
     {"name":"proton-wineland-11.0-20261202-x86_64_v3","url":"https://github.com/nanomatters/proton-salkim/releases/download/wineland-11.0-20261202/proton-wineland-11.0-20261202-x86_64_v3.tar.xz","size_human":"339.4 MiB"},
     {"name":"proton-wineland-11.0-20261202-x86_64_wow64","url":"https://github.com/nanomatters/proton-salkim/releases/download/wineland-11.0-20261202/proton-wineland-11.0-20261202-x86_64_wow64.tar.xz","size_human":"311.9 MiB"},
