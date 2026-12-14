@@ -641,6 +641,11 @@
     {"name":"WINE_LG_8-18-1","url":"https://github.com/Castro-Fidel/wine_builds/releases/download/WINE_LG_8-18-1/WINE_LG_8-18-1.tar.xz","size_human":"185.5 MiB"}
   ],
   "proton_cachyos": [
+    {"name":"proton-cachyos-11.0-20261203-slr-arm64","url":"https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-arm64.tar.xz","size_human":"355.7 MiB"},
+    {"name":"proton-cachyos-11.0-20261203-slr-x86_64-llvm","url":"https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64-llvm.tar.xz","size_human":"285.1 MiB"},
+    {"name":"proton-cachyos-11.0-20261203-slr-x86_64","url":"https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64.tar.xz","size_human":"342.8 MiB"},
+    {"name":"proton-cachyos-11.0-20261203-slr-x86_64_v3-llvm","url":"https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64_v3-llvm.tar.xz","size_human":"286.9 MiB"},
+    {"name":"proton-cachyos-11.0-20261203-slr-x86_64_v3","url":"https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261203-slr/proton-cachyos-11.0-20261203-slr-x86_64_v3.tar.xz","size_human":"342.4 MiB"},
     {"name":"proton-cachyos-11.0-20261015-slr-arm64","url":"https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-arm64.tar.xz","size_human":"350.5 MiB"},
     {"name":"proton-cachyos-11.0-20261015-slr-x86_64","url":"https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64.tar.xz","size_human":"331.2 MiB"},
     {"name":"proton-cachyos-11.0-20261015-slr-x86_64_v3","url":"https://github.com/CachyOS/proton-cachyos/releases/download/cachyos-11.0-20261015-slr/proton-cachyos-11.0-20261015-slr-x86_64_v3.tar.xz","size_human":"325.6 MiB"},
