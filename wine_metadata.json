@@ -1,7 +1,7 @@
 {
   "proton_ge": [
+    {"name":"GE-Proton11-19-x86_64","url":"https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-19/GE-Proton11-19-x86_64.tar.gz","size_human":"571.2 MiB"},
     {"name":"GE-Proton11-18-x86_64","url":"https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-18/GE-Proton11-18-x86_64.tar.gz","size_human":"571.1 MiB"},
-    {"name":"GE-Proton11-18","url":"https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-18/GE-Proton11-18.tar.gz","size_human":"570.1 MiB"},
     {"name":"GE-Proton11-17-x86_64","url":"https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-17/GE-Proton11-17-x86_64.tar.gz","size_human":"571.0 MiB"},
     {"name":"GE-Proton11-16-x86_64","url":"https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-16/GE-Proton11-16-x86_64.tar.gz","size_human":"570.9 MiB"},
     {"name":"GE-Proton11-15-x86_64","url":"https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-15/GE-Proton11-15-x86_64.tar.gz","size_human":"570.9 MiB"},
@@ -886,6 +886,7 @@
     {"name":"proton-wineland-11.0-20260908-x86_64_wow64","url":"https://github.com/nanomatters/proton-salkim/releases/download/wineland-11.0-20260908/proton-wineland-11.0-20260908-x86_64_wow64.tar.xz","size_human":"317.7 MiB"}
   ],
   "proton_dw": [
+    {"name":"dwproton-11.0-19-x86_64","url":"https://github.com/dawn-winery/dwproton-mirror/releases/download/dwproton-11.0-19/dwproton-11.0-19-x86_64.tar.xz","size_human":"336.7 MiB"},
     {"name":"dwproton-11.0-18-x86_64","url":"https://github.com/dawn-winery/dwproton-mirror/releases/download/dwproton-11.0-18/dwproton-11.0-18-x86_64.tar.xz","size_human":"326.3 MiB"},
     {"name":"dwproton-11.0-17-x86_64","url":"https://github.com/dawn-winery/dwproton-mirror/releases/download/dwproton-11.0-17/dwproton-11.0-17-x86_64.tar.xz","size_human":"326.1 MiB"},
     {"name":"dwproton-11.0-16-x86_64","url":"https://github.com/dawn-winery/dwproton-mirror/releases/download/dwproton-11.0-16/dwproton-11.0-16-x86_64.tar.xz","size_human":"323.8 MiB"},
