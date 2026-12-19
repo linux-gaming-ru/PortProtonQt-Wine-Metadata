@@ -79,7 +79,8 @@
     {"name":"WS12WineSikarugir10.0_7","url":"https://github.com/Sikarugir-App/Engines/releases/download/v1.0/WS12WineSikarugir10.0_7.tar.xz","size_human":"158.6 MiB"},
     {"name":"WS12WineSikarugir10.0_8","url":"https://github.com/Sikarugir-App/Engines/releases/download/v1.0/WS12WineSikarugir10.0_8.tar.xz","size_human":"158.6 MiB"},
     {"name":"WS12WineSikarugir11.0","url":"https://github.com/Sikarugir-App/Engines/releases/download/v1.0/WS12WineSikarugir11.0.tar.xz","size_human":"159.4 MiB"},
-    {"name":"WS12WineSikarugir11.0_1","url":"https://github.com/Sikarugir-App/Engines/releases/download/v1.0/WS12WineSikarugir11.0_1.tar.xz","size_human":"159.5 MiB"}
+    {"name":"WS12WineSikarugir11.0_1","url":"https://github.com/Sikarugir-App/Engines/releases/download/v1.0/WS12WineSikarugir11.0_1.tar.xz","size_human":"159.5 MiB"},
+    {"name":"WS12WineSikarugir11.0_2","url":"https://github.com/Sikarugir-App/Engines/releases/download/v1.0/WS12WineSikarugir11.0_2.tar.xz","size_human":"159.5 MiB"}
   ],
   "game-porting-toolkit": [
     {"name":"game-porting-toolkit-3.0-3","url":"https://github.com/Gcenx/game-porting-toolkit/releases/download/Game-Porting-Toolkit-3.0-3/game-porting-toolkit-3.0-3.tar.xz","size_human":"228.1 MiB"},
