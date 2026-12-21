@@ -198,7 +198,7 @@ exclude_arm_entries "$TEMP_DIR/proton_ge_all.json" > "$TEMP_DIR/proton_ge.json"
 
 # WINE_KRON4EK
 fetch_github_releases "Kron4ek/Wine-Builds" "$TEMP_DIR/wine_kron4ek_releases.json" "^7\\."
-create_wine_entries "$TEMP_DIR/wine_kron4ek_releases.json" "\\.tar\\.xz$" "-x86|rc[0-9]|beta[0-9]" > "$TEMP_DIR/wine_kron4ek.json"
+create_wine_entries "$TEMP_DIR/wine_kron4ek_releases.json" "\\.tar\\.xz$" "-x86|wow64|rc[0-9]|beta[0-9]" > "$TEMP_DIR/wine_kron4ek.json"
 cp "$TEMP_DIR/wine_kron4ek.json" "$TEMP_DIR/wine_kron4ek_all.json"
 
 # PROTON_LG
@@ -225,7 +225,7 @@ exclude_arm_entries "$TEMP_DIR/proton_cachyos_all.json" > "$TEMP_DIR/proton_cach
 # PROTON_WINELAND
 fetch_github_releases "nanomatters/proton-cachyos" "$TEMP_DIR/proton_wineland_releases.json"
 jq 'map(select(.tag_name | test("rc|beta"; "i") | not))' "$TEMP_DIR/proton_wineland_releases.json" > "$TEMP_DIR/proton_wineland_releases_filtered.json"
-create_wine_entries "$TEMP_DIR/proton_wineland_releases_filtered.json" "\\.tar\\.xz$" "znver" > "$TEMP_DIR/proton_wineland_all.json"
+create_wine_entries "$TEMP_DIR/proton_wineland_releases_filtered.json" "\\.tar\\.xz$" "wow64" > "$TEMP_DIR/proton_wineland_all.json"
 jq -c 'select(.name | startswith("proton-wineland-"))' "$TEMP_DIR/proton_wineland_all.json" > "$TEMP_DIR/proton_wineland_all_filtered.json"
 mv "$TEMP_DIR/proton_wineland_all_filtered.json" "$TEMP_DIR/proton_wineland_all.json"
 exclude_arm_entries "$TEMP_DIR/proton_wineland_all.json" > "$TEMP_DIR/proton_wineland.json"
