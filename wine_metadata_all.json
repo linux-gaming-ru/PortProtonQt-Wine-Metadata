@@ -749,6 +749,7 @@
     {"name":"proton-wineland-11.0-20260908-x86_64_v3","url":"https://github.com/nanomatters/proton-salkim/releases/download/wineland-11.0-20260908/proton-wineland-11.0-20260908-x86_64_v3.tar.xz","size_human":"335.1 MiB"}
   ],
   "proton_dw": [
+    {"name":"dwproton-11.0-20-x86_64","url":"https://github.com/dawn-winery/dwproton-mirror/releases/download/dwproton-11.0-20/dwproton-11.0-20-x86_64.tar.xz","size_human":"336.7 MiB"},
     {"name":"dwproton-11.0-19-x86_64","url":"https://github.com/dawn-winery/dwproton-mirror/releases/download/dwproton-11.0-19/dwproton-11.0-19-x86_64.tar.xz","size_human":"336.7 MiB"},
     {"name":"dwproton-11.0-18-x86_64","url":"https://github.com/dawn-winery/dwproton-mirror/releases/download/dwproton-11.0-18/dwproton-11.0-18-x86_64.tar.xz","size_human":"326.3 MiB"},
     {"name":"dwproton-11.0-17-x86_64","url":"https://github.com/dawn-winery/dwproton-mirror/releases/download/dwproton-11.0-17/dwproton-11.0-17-x86_64.tar.xz","size_human":"326.1 MiB"},
