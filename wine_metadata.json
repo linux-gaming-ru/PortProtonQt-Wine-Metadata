@@ -1,5 +1,6 @@
 {
   "proton_ge": [
+    {"name":"GE-Proton11-20-x86_64","url":"https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-20/GE-Proton11-20-x86_64.tar.gz","size_human":"571.5 MiB"},
     {"name":"GE-Proton11-19-x86_64","url":"https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-19/GE-Proton11-19-x86_64.tar.gz","size_human":"571.2 MiB"},
     {"name":"GE-Proton11-18-x86_64","url":"https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-18/GE-Proton11-18-x86_64.tar.gz","size_human":"571.1 MiB"},
     {"name":"GE-Proton11-17-x86_64","url":"https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-17/GE-Proton11-17-x86_64.tar.gz","size_human":"571.0 MiB"},
