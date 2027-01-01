@@ -144,7 +144,7 @@ exclude_arm_entries() {
 create_linux_metadata() {
     local output_file="$1"
     local suffix="$2"
-    local categories=(proton_ge wine_kron4ek proton_lg proton_cachyos proton_wineland proton_dw proton_em)
+    local categories=(proton_ge wine_kron4ek proton_lg proton_cachyos proton_wineland proton_dw proton_em bottles)
 
     {
         echo "{"
@@ -190,6 +190,12 @@ fetch_cloud_lg_allowlist() {
 }
 
 log "Начало генерации метаданных..."
+
+# BOTTLES
+fetch_github_releases "bottlesdevs/wine" "$TEMP_DIR/bottles_releases.json"
+create_wine_entries "$TEMP_DIR/bottles_releases.json" "\\.tar\\.(xz|gz)$" "-symbols$" | \
+    jq -c 'select(.name | test("^(soda|protosoda)-"; "i"))' > "$TEMP_DIR/bottles_all.json"
+exclude_arm_entries "$TEMP_DIR/bottles_all.json" > "$TEMP_DIR/bottles.json"
 
 # PROTON_GE
 fetch_github_releases "GloriousEggroll/proton-ge-custom" "$TEMP_DIR/proton_ge_releases.json" "GE-Proton7-"
